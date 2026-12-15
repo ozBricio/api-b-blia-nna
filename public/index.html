@@ -1,72 +1,22 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bíblia Apostólica</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Bíblia Apostólica (NAA)</title>
 </head>
 <body>
-  <div class="app">
-    <aside class="sidebar">
-      <div class="brand">
-        <div class="brand-mark">BA</div>
-        <div class="brand-text">
-          <div class="brand-title">Bíblia Apostólica</div>
-          <div class="brand-sub">Notas, estudos e dicionário</div>
-        </div>
-      </div>
-
-      <div class="search-block">
-        <label class="field-label" for="buscaGlobal">Buscar nas notas</label>
-        <div class="search-row">
-          <input id="buscaGlobal" class="input" type="text" placeholder="Ex.: fé, graça, João 3">
-          <button id="btnBuscar" class="btn btn-primary">Buscar</button>
-        </div>
-      </div>
-
-      <div class="nav-section">
-        <div class="nav-section-title">Navegação</div>
-        <button class="nav-item active" data-view="biblia">Bíblia (notas)</button>
-        <button class="nav-item" data-view="dicionario">Dicionário</button>
-        <button class="nav-item" data-view="estudos">Estudos apostólicos</button>
-        <button class="nav-item" data-view="personagens">Personagens</button>
-        <button class="nav-item" data-view="ofertas">Ofertas</button>
-      </div>
-
-      <div class="nav-section books-section" id="booksSection">
-        <div class="nav-section-title">Livros</div>
-        <div class="testament-tabs">
-          <button class="tab active" data-testament="AT">Antigo</button>
-          <button class="tab" data-testament="NT">Novo</button>
-        </div>
-        <div id="bookList" class="book-list"></div>
-      </div>
-
-      <div class="sidebar-foot">
-        <div class="foot-note">Conteúdo extraído do aplicativo Bíblia Apostólica (pacote local).</div>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="topbar">
-        <div class="crumbs" id="crumbs">Bíblia (notas)</div>
-        <div class="topbar-right">
-          <span class="pill" id="statusPill">Carregando...</span>
-        </div>
-      </header>
-
-      <section class="content" id="content">
-        <div class="empty-state">
-          <h1>Bíblia Apostólica</h1>
-          <p>Selecione um livro para ver as notas por capítulo e versículo.</p>
-        </div>
-      </section>
-    </main>
-  </div>
-  <script src="app.js"></script>
+  <main>
+    <h1>API Bíblia Apostólica (NAA)</h1>
+    <p>API estática em JSON. Use os endpoints abaixo.</p>
+    <ul>
+      <li><a href="/api-github/status.json">/api-github/status.json</a></li>
+      <li><a href="/api-github/livros.json">/api-github/livros.json</a></li>
+      <li><a href="/api-github/capitulo/43N/3.json">/api-github/capitulo/43N/3.json</a> (João 3)</li>
+      <li><a href="/api-github/capitulo/44N/1.json">/api-github/capitulo/44N/1.json</a> (Atos 1)</li>
+      <li><a href="/api-github/capitulo/66N/1.json">/api-github/capitulo/66N/1.json</a> (Apocalipse 1)</li>
+      <li><a href="/api-github/dicionario.json">/api-github/dicionario.json</a></li>
+    </ul>
+  </main>
 </body>
 </html>
