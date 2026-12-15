@@ -26,6 +26,7 @@ Exemplos: Gênesis=`01O`, Salmos=`19O`, Mateus=`40N`, João=`43N`, Atos=`44N`, A
 
 ## Uso (depois de publicar no GitHub)
 Com GitHub Pages ou raw:
-`https://SEU_USUARIO.github.io/SEU_REPO/api-github/capitulo/43N/3.json`
+`https://ozBricio.github.io/api-b-blia-nna/api-github/capitulo/43N/3.json`
 ou
-`https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/api-github/capitulo/43N/3.json`
+`https://raw.githubusercontent.com/ozBricio/api-b-blia-nna/main/api-github/capitulo/43N/3.json`
+
