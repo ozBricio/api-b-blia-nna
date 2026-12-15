@@ -1,4 +1,4 @@
-﻿# Bíblia Apostólica - API (NAA)
+# Bíblia Apostólica - API (NAA)
 
 API estática em JSON com o texto bíblico (NAA) + notas da Bíblia Apostólica extraídas do APK.
 
