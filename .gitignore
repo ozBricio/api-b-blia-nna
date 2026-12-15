@@ -1,4 +1,4 @@
-node_modules/
+﻿node_modules/
 data/bible/naa_by_code.json
+.env.local
 .vercel
-.env*

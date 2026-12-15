@@ -1,7 +1,4 @@
-﻿{
-  "version": 2,
-  "public": true,
-  "cleanUrls": false,
+{
   "headers": [
     {
       "source": "/api-github/(.*)",
